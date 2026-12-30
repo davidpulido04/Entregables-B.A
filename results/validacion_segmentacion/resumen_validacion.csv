@@ -1,0 +1,4 @@
+﻿grupo;n_imagenes;cromosomas_anotados_total;objetos_detectados_total;MAE_objetos;RMSE_objetos;sesgo_medio_objetos;error_relativo_medio_pct;recuento_exacto_n;recuento_exacto_pct;recuento_inferior_n;recuento_superior_n
+evaluacion;29;1332;980;12,551724137931034;14,36230698978982;-12,137931034482758;27,301349325337334;1;3,4482758620689653;26;2
+desarrollo;2;92;90;1,0;1,4142135623730951;-1,0;2,1739130434782608;1;50,0;1;0
+total_exploratorio;31;1424;1070;11,806451612903226;13,895926532388849;-11,419354838709678;25,680224403927074;2;6,451612903225806;27;2
